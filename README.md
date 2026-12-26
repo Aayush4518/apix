@@ -6,7 +6,7 @@ Apix is a lightweight CLI tool that lets you **run, save, and generate API reque
 
 
 # Apix
-npm: ```https://www.npmjs.com/package/apix-dev-cli```
+npm: ```https://www.npmjs.com/package/apix-dev-cli``` <br>
 Install: npm install -g apix-dev-cli
 
 [![npm version](https://img.shields.io/npm/v/apix-dev-cli)](https://www.npmjs.com/package/apix-dev-cli)
